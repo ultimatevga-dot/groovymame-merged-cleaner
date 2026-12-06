@@ -22,3 +22,5 @@ A Python (`tkinter`) GUI tool built to filter, clean, and curate **MAME Merged**
 2. Run the script with Python 3:
    ```bash
    python mame_conversor.py
+   <img width="1135" height="1001" alt="preview" src="https://github.com/user-attachments/assets/cbdb6977-90c6-4635-bd5d-9f7c795940d3" />
+
