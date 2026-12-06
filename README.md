@@ -17,10 +17,11 @@ A Python (`tkinter`) GUI tool built to filter, clean, and curate **MAME Merged**
 * **5-language UI:** Spanish, English, Brazilian Portuguese, Italian, and French, with automatic system language detection.
 
 ## Usage
+ <img width="1135" height="1001" alt="preview" src="https://github.com/user-attachments/assets/cbdb6977-90c6-4635-bd5d-9f7c795940d3" />
 
 1. Place `mame_conversor.py` (and optionally `aria2c.exe` and `icono.ico`) in a working folder.
 2. Run the script with Python 3:
    ```bash
    python mame_conversor.py
-   <img width="1135" height="1001" alt="preview" src="https://github.com/user-attachments/assets/cbdb6977-90c6-4635-bd5d-9f7c795940d3" />
+  
 
